@@ -7,6 +7,7 @@
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 [![Status: experimental](https://img.shields.io/badge/status-v0%20experimental-orange.svg)](#status)
 [![npm](https://img.shields.io/npm/v/@copenode/core.svg)](https://www.npmjs.com/package/@copenode/core)
+[![M8ven Score](https://m8ven.ai/badge/mcp/copenode-copenode-qsc39u?v=82958b34b92d6e833bf9088a4ae3ff76)](https://m8ven.ai/mcp/copenode-copenode-qsc39u?s=readme)
 
 copenode is the policy spine beneath heterogeneous agent nodes — assistant gateways, coding-agent fleets, schedulers, sandboxes, machines. Nodes declare identity, trust, and budget; copenode routes work to them, meters every action, and contains every blast radius.
 
